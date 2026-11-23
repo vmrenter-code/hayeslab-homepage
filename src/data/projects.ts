@@ -30,6 +30,14 @@ const projects: Project[] = [
     description: 'Basic Local Alignment of Network Topology - fast, unbiased statistical graphlet sampling for any graphlet use.',
     projectUrl: 'https://hayeslab.ics.uci.edu/blant', // Placeholder link
   },
+  {
+    id: 'network synthesis', // synthnetgen (web tool lives in the BLANT web interface)
+    category: 'networks',
+    name: 'Graphlet-Based Network Synthesis (SynthNetGen)',
+    imageUrl: '/assets/pose-under-development.svg',
+    description: 'Give SynthNetGen an input network and it generates a new synthetic network with the same nodes and edges that looks the same, graphlet by graphlet. Network synthesis is still under development; for now, the tool can run community detection on your network and lets you download the network and its communities as a zip file.',
+    projectUrl: 'https://hayeslab.ics.uci.edu/blant/network-synthesis',
+  },
   // {
   //   id: 'link prediction', //blant
   //   category: 'networks',
