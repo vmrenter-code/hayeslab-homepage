@@ -103,6 +103,7 @@ const ToolsPage: React.FC = () => {
                   description={project.description}
                   projectUrl={project.projectUrl}
                   paperUrl={project.paperUrl}
+                  notice={project.notice}
                   anchorId={toAnchorId(project.id)}
                 />
               ))}
@@ -121,6 +122,7 @@ const ToolsPage: React.FC = () => {
                   description={project.description}
                   projectUrl={project.projectUrl}
                   paperUrl={project.paperUrl}
+                  notice={project.notice}
                   anchorId={toAnchorId(project.id)}
                 />
               ))}
@@ -138,6 +140,7 @@ const ToolsPage: React.FC = () => {
                   description={project.description}
                   projectUrl={project.projectUrl}
                   paperUrl={project.paperUrl}
+                  notice={project.notice}
                   anchorId={toAnchorId(project.id)}
                 />
               ))}
@@ -155,6 +158,7 @@ const ToolsPage: React.FC = () => {
                   description={project.description}
                   projectUrl={project.projectUrl}
                   paperUrl={project.paperUrl}
+                  notice={project.notice}
                   anchorId={toAnchorId(project.id)}
                 />
               ))}

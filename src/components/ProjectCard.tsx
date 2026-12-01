@@ -9,10 +9,11 @@ interface ProjectCardProps {
   description: string;
   projectUrl: string; // Corresponds to link in our data
   paperUrl?: string; // Optional link to a published paper
+  notice?: string; // Optional note shown under the description
   anchorId?: string; // Lets the sidebar scroll to this card
 }
 
-const ProjectCard: React.FC<ProjectCardProps> = ({ name, imageUrl, description, projectUrl, paperUrl, anchorId }) => {
+const ProjectCard: React.FC<ProjectCardProps> = ({ name, imageUrl, description, projectUrl, paperUrl, notice, anchorId }) => {
   return (
     <article className="project-row" id={anchorId}>
       {
@@ -39,6 +40,7 @@ const ProjectCard: React.FC<ProjectCardProps> = ({ name, imageUrl, description, 
           )}
         </h3>
         <p className="project-description">{description}</p>
+        {notice && <p className="project-notice">{notice}</p>}
         {paperUrl && (
           <a
             href={paperUrl}

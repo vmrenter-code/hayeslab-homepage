@@ -450,6 +450,14 @@ select:focus-visible {
 .sidebar-section:last-child {
   margin-bottom: 0;
 }
+/* Notice under a project's description (e.g. site temporarily down) */
+.project-notice {
+  margin-top: 0.5rem;
+  color: #b3261e;
+  font-weight: 600;
+  font-style: italic;
+}
+
 /* "Read the paper" link on project cards */
 .project-paper-link {
   display: inline-block;

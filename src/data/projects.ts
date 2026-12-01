@@ -9,6 +9,7 @@ interface Project {
   description: string;
   projectUrl: string;
   paperUrl?: string; // Optional link to a published paper
+  notice?: string; // Optional note shown under the description (e.g. site down)
 }
 
 const projects: Project[] = [
@@ -20,7 +21,8 @@ const projects: Project[] = [
     name: 'Global Network Alignment (SANA)',
     imageUrl: '/assets/SANA.gif',
     description: 'The Simulating Annealing Network Aligner (SANA) is designed originally to align protein-protein interaction (PPI) networks, but now is able to align arbitrary undirected graphs, weighted on unweighted. It can produce near-optimal alignments of PPI-sized networks in about an hour, and it has been used to successfully align networks with up to 100,000 nodes and 100 million edges (though those alignments take about a week of CPU to complete).',
-    projectUrl: 'https://sana.ics.uci.edu/', //Temporarily send to old working SANA Site
+    projectUrl: '', // Link removed while site is down; was 'https://sana.ics.uci.edu/'
+    notice: '[Website under construction because it was hacked]',
   },
   {
     id: 'local network alignment', // blant
@@ -110,7 +112,8 @@ const projects: Project[] = [
     imageUrl: '/assets/sparcfire.jpg',
     description: 'Given an approximately centered image of a spiral galaxy, this tool finds, centers, and sizes \
             the galaxy and then automatically extracts structural information about the spiral arms. For each arm segment found, we list the pixels in that segment, allowing image analysis on a per-arm-segment basis. ',
-    projectUrl: 'https://sparcfire.ics.uci.edu',
+    projectUrl: '', // Link removed while site is down; was 'https://sparcfire.ics.uci.edu'
+    notice: '[Website under construction because it was hacked]',
   },
 
   // classifiers-pvalues
